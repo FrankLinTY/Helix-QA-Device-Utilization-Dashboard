@@ -717,7 +717,7 @@ new Chart(stageCtx, {
     animation: false,
     responsive: true,
     maintainAspectRatio: false,
-    devicePixelRatio: 1,
+    devicePixelRatio: window.devicePixelRatio || 1,
     plugins: {
       legend: {
         display: true,
